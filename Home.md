@@ -14,7 +14,7 @@ The tool was built  for the Center for [High-Performance Computing](http://hpcc.
 
 The main user dashboard serves as the main page for the user. It allows the user to **select from a list of available or in-progress quizzes** to complete, or **view personal statistics** on previously completed assessments. *Below are some sample snapshots of elements within the main user dashboard.*
 
-
+![](https://github.com/hachuele/quiz-app/tree/master/readme_images/main_dashboard.png)
 
 ![MAIN DASHBOARD SAMPLE](https://github.com/hachuele/quiz-app/tree/master/readme_images/main_dashboard.png)
 
