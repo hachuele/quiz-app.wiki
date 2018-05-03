@@ -18,7 +18,7 @@ The main user dashboard serves as the main page for the user. It allows the user
 
 ![MAIN DASHBOARD SAMPLE](https://github.com/hachuele/quiz-app/tree/master/readme_images/main_dashboard.png)
 
-[[https://github.com/hachuele/quiz-app/tree/master/readme_images/main_dashboard.png|alt=MAIN DASHBOARD SAMPLE]]
+[[https://github.com/hachuele/quiz-app/tree/master/readme_images/main_dashboard.png]]
 
 The user may look at a full history of completed quizzes and statistics through the "**SEE MORE**" button located in the *'completed quizzes' card*. As shown, users may take a particular quiz as many times as they deem it necessary.
 
